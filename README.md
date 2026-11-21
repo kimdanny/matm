@@ -4,6 +4,8 @@
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-MATM--Trajectories-yellow.svg)](https://huggingface.co/datasets/toeunkim/matm-trajectories)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/kimdanny/matm?utm_source=readme&utm_medium=badge)
+
 **MATM** is a framework for population-level storage and retrieval of
 agent-generated action-observation trajectories. *Producer agents* contribute
 trajectories to a shared repository; *consumer agents* retrieve relevant
